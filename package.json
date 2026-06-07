@@ -1,0 +1,6 @@
+{
+  "name": "red-flag-detector",
+  "version": "1.0.0",
+  "description": "Can you spot software BS? A swipe-based game of buying red flags.",
+  "private": true
+}
